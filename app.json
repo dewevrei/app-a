@@ -1,5 +1,5 @@
 {
   "name": "app-a",
   "port": 8080,
-  "health_delay_ms": 600000
+  "health_delay_ms": 0
 }
